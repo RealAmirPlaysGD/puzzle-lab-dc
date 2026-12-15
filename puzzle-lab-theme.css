@@ -637,16 +637,13 @@ hr {
    PUZZLE LAB 2.0
    CHALLENGE YOUR MIND.
    ============================================================ */
-/* PUZZLE LAB HOME ICON — FIX */
+/* PUZZLE LAB HOME ICON — TARGETED FIX */
 
-[data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
-    background-color: transparent !important;
-    background-image: url("https://raw.githubusercontent.com/RealAmirPlaysGD/puzzle-lab-dc/main/puzzle-lab-icon.svg") !important;
-    background-position: center !important;
-    background-repeat: no-repeat !important;
-    background-size: 65% 65% !important;
+nav [data-list-item-id="guildsnav___home"] svg {
+    opacity: 0 !important;
 }
 
-[data-list-item-id="guildsnav___home"] [class*="childWrapper"] svg {
-    display: none !important;
+nav [data-list-item-id="guildsnav___home"] foreignObject {
+    background: url("https://raw.githubusercontent.com/RealAmirPlaysGD/puzzle-lab-dc/main/puzzle-lab-icon.svg")
+        center / 65% no-repeat !important;
 }
