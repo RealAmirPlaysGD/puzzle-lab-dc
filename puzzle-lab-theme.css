@@ -636,3 +636,12 @@ hr {
    PUZZLE LAB 2.0
    CHALLENGE YOUR MIND.
    ============================================================ */
+/* PUZZLE LAB HOME ICON */
+
+[class*="guilds_"] [data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
+    background: url("https://raw.githubusercontent.com/RealAmirPlaysGD/puzzle-lab-dc/main/puzzle-lab-icon.svg") center / 72% no-repeat !important;
+}
+
+[class*="guilds_"] [data-list-item-id="guildsnav___home"] [class*="childWrapper"] svg {
+    opacity: 0 !important;
+}
