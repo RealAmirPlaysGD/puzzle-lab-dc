@@ -1,9 +1,10 @@
 /**
  * @name Puzzle Lab 2.0
  * @author Puzzle Lab
- * @version 1.0.0
+ * @version 1.0.1
  * @description CHALLENGE YOUR MIND.
  */
+
 /* ============================================================
    PUZZLE LAB 2.0
    VENCORD QUICKCSS THEME
@@ -643,7 +644,7 @@ hr {
     background-image: url("https://raw.githubusercontent.com/RealAmirPlaysGD/puzzle-lab-dc/main/puzzle-lab-icon.svg") !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
-    background-size: 100% 100% !important;
+    background-size: 65% 65% !important;
 }
 
 [data-list-item-id="guildsnav___home"] [class*="childWrapper"] svg {
